@@ -365,7 +365,7 @@ class CombinedApp:
 
     def build_general(self, r):
         f = tk.Frame(r, pady=6, padx=12, bg=BG); f.pack(fill=tk.X)
-        self.g1, _ = self.mk(f, 1, ["Check unsnapped notes/Preview/green lines & stacked notes."], [], w=5)
+        self.g1, _ = self.mk(f, 1, ["Check unsnapped notes/Preview/red lines & stacked notes."], [], w=5)
         self.g2, _ = self.mk(f, 2, ["Epilepsy warning must be on if there is a storyboard."], [], w=5)
         self.g3, _ = self.mk(f, 3, ["Consistency of audio, video, Preview Point, Uninherited timing point & Metadata."], [], w=5)
         self.g4, _ = self.mk(f, 4, ["Check hitnormal audio files in folder & missing HitNormal."], [], w=5)
