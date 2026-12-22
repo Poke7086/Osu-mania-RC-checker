@@ -64,7 +64,7 @@ Select an .osu file and a diffs preset (ofc you can type it yourself if the rc c
 Select a mapset folder, and click check
 
 ### What it can check:
-1. Unsnapped note/preview/red lines/ stacked note
+1. Unsnapped note/preview/green lines/ stacked note
 
 2. Storyboard Epilepsy Warning
 
