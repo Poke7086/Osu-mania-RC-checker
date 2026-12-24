@@ -85,3 +85,5 @@ Select a mapset folder, and click check
 10. Genre and language tags
 
 11. Standardise vs. feat. format
+
+12. identical HP/OD (forget to adjust)
